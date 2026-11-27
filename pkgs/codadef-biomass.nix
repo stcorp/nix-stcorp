@@ -2,11 +2,11 @@
 
 stdenv.mkDerivation {
   pname = "codadef-biomass";
-  version = "2026-11-20";
+  version = "2026-11-27";
 
   src = fetchGit {
     url = "https://github.com/stcorp/codadef-biomass.git";
-    rev = "7b5eed57832021ef8e4c282b7a9f9c33121adb35";
+    rev = "e502884a5a663c186511d28d222c3c4c3fb8f5a2";
     ref = "main";
   };
 
