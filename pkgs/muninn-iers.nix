@@ -8,7 +8,7 @@ with builtins;
 
 buildPythonPackage {
   pname = "muninn-iers";
-  version = "2025-10-20";
+  version = "0-unstable-2025-10-20";
   pyproject = true;
 
   src = fetchGit {

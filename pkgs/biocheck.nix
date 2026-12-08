@@ -8,7 +8,7 @@ with builtins;
 
 buildPythonPackage {
   pname = "biocheck";
-  version = "2023-12-15";
+  version = "1.1";
   pyproject = true;
 
   src = fetchGit {

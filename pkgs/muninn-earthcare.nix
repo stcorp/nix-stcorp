@@ -8,7 +8,7 @@ with builtins;
 
 buildPythonPackage {
   pname = "muninn-earthcare";
-  version = "2025-11-26";
+  version = "0-unstable-2025-11-26";
   pyproject = true;
 
   src = fetchGit {

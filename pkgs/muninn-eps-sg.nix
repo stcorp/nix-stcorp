@@ -9,7 +9,7 @@ with builtins;
 
 buildPythonPackage {
   pname = "muninn-eps-sg";
-  version = "2025-12-19";
+  version = "0-unstable-2025-12-19";
   pyproject = true;
 
   src = fetchGit {

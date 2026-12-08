@@ -10,7 +10,7 @@ with builtins;
 
 buildPythonPackage {
   pname = "cscip-client";
-  version = "2026-09-11";
+  version = "0-unstable-2026-09-11";
   pyproject = true;
 
   src = fetchGit {

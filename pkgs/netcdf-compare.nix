@@ -9,7 +9,7 @@ with builtins;
 
 buildPythonPackage {
   pname = "netcdf-compare";
-  version = "2025-01-24";
+  version = "0-unstable-2025-01-24";
   pyproject = true;
 
   src = fetchGit {

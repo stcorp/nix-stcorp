@@ -9,7 +9,7 @@ with builtins;
 
 buildPythonPackage {
   pname = "muninn-sentinel5p";
-  version = "2026-09-28";
+  version = "3.1-unstable-2026-09-28";
 
   src = fetchGit {
     url = "https://github.com/stcorp/muninn-sentinel5p.git";

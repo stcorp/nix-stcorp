@@ -8,7 +8,7 @@ with builtins;
 
 buildPythonPackage {
   pname = "muninn-mtg";
-  version = "2025-10-06";
+  version = "0-unstable-2025-10-06";
   pyproject = true;
 
   src = fetchGit {

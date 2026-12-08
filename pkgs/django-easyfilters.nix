@@ -7,7 +7,7 @@
 
 buildPythonPackage {
   pname = "django-easyfilters";
-  version = "2023-04-25";
+  version = "0.7-unstable-2023-04-25";
   pyproject = true;
 
   src = builtins.fetchGit {

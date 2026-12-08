@@ -8,7 +8,7 @@ with builtins;
 
 buildPythonPackage {
   pname = "muninn-biomass";
-  version = "2026-03-05";
+  version = "1.0-unstable-2026-03-05";
   pyproject = true;
 
   src = fetchGit {

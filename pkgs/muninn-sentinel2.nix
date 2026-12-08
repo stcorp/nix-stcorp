@@ -8,7 +8,7 @@ with builtins;
 
 buildPythonPackage {
   pname = "muninn-sentinel2";
-  version = "2025-10-24";
+  version = "0-unstable-2025-10-24";
   pyproject = true;
 
   src = fetchGit {

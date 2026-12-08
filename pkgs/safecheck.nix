@@ -8,7 +8,7 @@ with builtins;
 
 buildPythonPackage {
   pname = "safecheck";
-  version = "2025-09-09";
+  version = "3.0-unstable-2025-09-09";
   pyproject = true;
 
   src = fetchGit {
